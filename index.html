@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>etching machine signal analysis — taylorhuang52</title>
+<meta name="description" content="蝕刻機台訊號分析">
+<style>
+:root{--bg:#0b1220;--panel:#111a2e;--text:#e8eefc;--muted:#9fb0d0;--accent:#38bdf8;--border:#24365e}
+@media (prefers-color-scheme:light){:root{--bg:#f4f7fc;--panel:#fff;--text:#14213d;--muted:#5b6b8c;--accent:#0284c7;--border:#d6e0f0}}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+header{padding:48px 20px 20px;text-align:center;background:radial-gradient(640px 280px at 50% -60px,rgba(56,189,248,.28),transparent 70%)}
+h1{margin:0;font-size:clamp(24px,5vw,36px);word-break:break-word}.subtitle{color:var(--muted);margin:10px auto 0;max-width:640px}
+main{max-width:960px;margin:0 auto;padding:16px 20px 56px}
+#search{width:100%;padding:12px 16px;font-size:16px;border-radius:12px;border:1px solid var(--border);background:var(--panel);color:var(--text);margin-bottom:16px;display:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.card{background:var(--panel);border:1px solid var(--border);border-radius:16px;padding:18px;text-decoration:none;color:var(--text);display:block;transition:transform .15s,border-color .15s}
+.card:hover{transform:translateY(-2px);border-color:var(--accent)}.card h2{margin:0 0 6px;font-size:15.5px;word-break:break-all}
+.card p{margin:0;color:var(--muted);font-size:13.5px}.badge{display:inline-block;background:var(--accent);color:#fff;border-radius:999px;padding:1px 10px;font-size:12px;font-weight:700;margin-bottom:8px}
+nav{text-align:center;padding:0 20px 40px}nav a{color:var(--accent);text-decoration:none;margin:0 10px}
+</style>
+</head>
+<body>
+<header><h1>etching machine signal analysis</h1><p class="subtitle">蝕刻機台訊號分析</p></header>
+<main>
+<input id="search" type="search" placeholder="搜尋工具…" aria-label="搜尋工具">
+<div class="grid" id="grid">
+<a class="card" href="%E8%9D%95%E5%88%BB%E6%A9%9FLog%E8%A8%8A%E8%99%9F%E5%88%86%E6%9E%90%E5%A0%B1%E5%91%8A.html"><h2>蝕刻機Log訊號分析報告.html</h2><p>347 KB</p></a>
+<a class="card" href="%E8%9D%95%E5%88%BB%E6%A9%9FLog%E8%A8%8A%E8%99%9F%E8%88%87%E8%89%AF%E7%8E%87%E7%9B%B8%E9%97%9C%E6%80%A7%E5%88%86%E6%9E%90.html"><h2>蝕刻機Log訊號與良率相關性分析.html</h2><p>650 KB</p></a>
+</div>
+</main>
+<nav><a href="../">← 回專案入口</a><a href="https://github.com/taylorhuang52/etching_machine_signal_analysis" target="_blank" rel="noopener">GitHub Repository</a></nav>
+<script>
+const q=document.getElementById('search');
+q.addEventListener('input',()=>{const v=q.value.trim().toLowerCase();
+document.querySelectorAll('.card').forEach(c=>c.style.display=c.textContent.toLowerCase().includes(v)?'':'none');});
+</script>
+</body>
+</html>
